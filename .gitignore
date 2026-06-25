@@ -1,0 +1,6 @@
+.env
+database/known_faces/*
+*.yml
+__pycache__/
+*.pyc
+venv/
